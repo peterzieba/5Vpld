@@ -60,11 +60,14 @@ This is a "Choose your own adventure novel". Covered here are many approaches an
 # News and Status
 * Microchip has released the PIC16F13145 (Jan 2024?)
   * This chip combines a microcontroller with configurable logic blocks (CLB) which may well suit the needs of what you are otherwise seeking on this page.
+* TI has released their [TPLD chips](https://www.ti.com/en-us/product-category/logic-voltage-translation/configurable-programmable-logic-ics/programmable-logic-devices) (~Oct 2024)
+  * Programmable using the free [Interconnect Studio](https://www.ti.com/tool/TPLD-ICS)
 * Microchip has [annouced EOL for a number of ATF150x devices specifically in PLCC packages](https://www.microchip.com/product-change-notifications/#/21273/MFOL-11XDWF690) on June 2024. There are a few variants where PLCC packages are still available for these (at the very least, the ATF1502 is still available in PLCC), and all other package types are unaffected.
 * Microchip has released [WinCUPL II](https://www.microchip.com/en-us/development-tool/wincupl) (v1.0.0 beta) on August 6th, 2025
   * The revision history only mentions adding compatability with Windows 10/11
   * Not mentioned in the release notes is that the included fitters for the ATF150x devices are now the latest version: 1918 (3-21-07) within WinCUPL II.
   * This repository and the utilities within were adamant about requiring the new fitters and the directions here recommended extracting these from Atmel Prochip. With WinCUPL II, this is no longer necessary -- the latest fitters come with WinCUPL II. Much of this repository is therefore out of date.
+* Stefan Reinauer has released [LinCUPL](https://github.com/reinauer/LinCUPL) (Nov 2026)
 
 # Background on digital logic.
 This repository isn't intended to be an introduction to digital logic, but a brief review and compare/contrast to similar things is provided here.
